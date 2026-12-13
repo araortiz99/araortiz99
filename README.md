@@ -9,6 +9,8 @@ Analista funcional SAP MM en Paraguay. Trabajo con SAP S/4HANA en procesos de co
 - **AgentSAP** · Desarrollo una base de conocimiento transversal para conectar requisitos, decisiones y evidencias con trazabilidad.
 - **QA e integraciones** · Diseño pruebas funcionales y de API, y uso SQL para validar datos y resultados de procesos.
 
-### Proyecto público
+### Proyectos públicos
 
 **[Oficina de Agentes](https://github.com/araortiz99/oficina-de-agentes)** · Un RPG con un mapa y cinco salas para explorar.
+
+**[Conciliación de inventario retail](conciliacion-inventario-qa/)** · Caso de QA funcional con SQL y SQLite. Incluye reglas trazables, datos sintéticos, pruebas automatizadas y evidencia de ejecución.

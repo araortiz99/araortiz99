@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Un caso de consultoría funcional y QA sobre conteo físico y conciliación de inventario.">
+  <title>Un conteo en cero no es un conteo ausente · La Lupa de Andy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">Andy Ortiz<span>.</span></a>
+    <nav aria-label="Principal"><a href="index.html#la-lupa">Volver a La Lupa</a></nav>
+  </header>
+  <main id="contenido" class="wrap">
+    <article class="reading">
+      <p class="eyebrow">La Lupa de Andy</p>
+      <h1>Un conteo en cero no es un conteo ausente</h1>
+      <p class="intro">Dos posiciones tienen 10 unidades de stock teórico. La diferencia entre registrar cero y dejar el conteo pendiente cambia lo que debe hacer Control de Inventarios.</p>
+      <p>Por Andy Ortiz</p>
+      <h2>La decisión funcional</h2>
+      <table>
+        <caption>Mismo stock teórico, dos decisiones</caption>
+        <thead><tr><th scope="col">Conteo</th><th scope="col">Diferencia</th><th scope="col">Acción</th></tr></thead>
+        <tbody>
+          <tr><td>0 UN registradas</td><td>−10 UN</td><td>Revisar el faltante</td></tr>
+          <tr><td>Ausente</td><td>Pendiente</td><td>Completar el conteo</td></tr>
+        </tbody>
+      </table>
+      <p>En la conciliación, conservé la ausencia de conteo como un estado distinto. La diferencia se calcula cuando hay una cantidad registrada y las unidades de medida son comparables. Así el reporte distingue un faltante que requiere investigación de una posición que todavía necesita un conteo.</p>
+      <h2>Cómo lo validé</h2>
+      <p>Preparé ambos escenarios con el mismo stock. En CP-03, la prueba espera <code>DIFERENCIA</code> y −10. En CP-04, espera <code>SIN_CONTEO</code> y una diferencia vacía. Las pruebas comparan la salida completa con un CSV de resultados esperados.</p>
+      <p>Usé datos sintéticos y SQLite. El resultado de la demo sirve como evidencia de las reglas de la simulación.</p>
+      <a class="button" href="https://github.com/araortiz99/araortiz99/tree/main/conciliacion-inventario-qa">Ver la consulta y las pruebas ↗</a>
+    </article>
+  </main>
+  <footer class="site-footer wrap"><a href="index.html#la-lupa">La Lupa de Andy</a></footer>
+</body>
+</html>

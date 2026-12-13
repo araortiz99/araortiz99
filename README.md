@@ -11,6 +11,8 @@ Analista funcional SAP MM en Paraguay. Trabajo con SAP S/4HANA en procesos de co
 
 ### Proyectos públicos
 
+**[Portfolio web · La Lupa de Andy](portfolio-web/)** · Consultoría funcional SAP, QA y casos de negocio con evidencia de prueba.
+
 **[Oficina de Agentes](https://github.com/araortiz99/oficina-de-agentes)** · Un RPG con un mapa y cinco salas para explorar.
 
 **[Conciliación de inventario retail](conciliacion-inventario-qa/)** · Caso de QA funcional con SQL y SQLite. Incluye reglas trazables, datos sintéticos, pruebas automatizadas y evidencia de ejecución.

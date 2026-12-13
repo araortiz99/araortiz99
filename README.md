@@ -1,16 +1,14 @@
-## Hi there 👋
+![Escritorio pixel art de Andy con Nyx, una terminal SAP y un estante de documentación](assets/pixel-workspace.svg)
 
-<!--
-**araortiz99/araortiz99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Andy Ortiz · @araortiz99
 
-Here are some ideas to get you started:
+Analista funcional SAP MM en Paraguay. Trabajo con SAP S/4HANA en procesos de compras, inventarios y logística para retail. Combino análisis funcional, QA y automatización para investigar incidentes, validar integraciones y documentar procesos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### En qué estoy trabajando
+
+- **AgentSAP** · Desarrollo una base de conocimiento transversal para conectar requisitos, decisiones y evidencias con trazabilidad.
+- **QA e integraciones** · Diseño pruebas funcionales y de API, y uso SQL para validar datos y resultados de procesos.
+
+### Proyecto público
+
+**[Oficina de Agentes](https://github.com/araortiz99/oficina-de-agentes)** · Un RPG con un mapa y cinco salas para explorar.

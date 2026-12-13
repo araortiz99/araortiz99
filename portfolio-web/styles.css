@@ -54,3 +54,78 @@ thead { background: var(--wash); }
   .hero, .projects { grid-template-columns: 1fr; }
   .hero-art { aspect-ratio: 5 / 4; min-height: 0; max-width: 22rem; }
 }
+
+/* Identidad visual de Andy Ortiz y La Lupa de Andy */
+:root {
+  --paper: #faf6ef;
+  --ink: #242339;
+  --muted: #4e4c62;
+  --line: #cec5d0;
+  --accent: #4e315f;
+  --wash: #eee5f0;
+}
+.brand { display: inline-flex; align-items: center; gap: .65rem; }
+.brand .monogram {
+  display: grid;
+  place-items: center;
+  width: 2.45rem;
+  aspect-ratio: 1;
+  background: var(--accent);
+  color: var(--paper);
+  border-radius: 50%;
+  font: 700 .86rem Georgia, serif;
+  letter-spacing: -.05em;
+}
+.hero { padding-block: clamp(2.4rem, 7vw, 6rem); }
+.hero h1 { max-width: 8ch; }
+.button { border-radius: .35rem; }
+.hero-art {
+  border-radius: 48% 48% 1rem 1rem;
+  background: #e7bdaa;
+  border: 0;
+  isolation: isolate;
+}
+.grid-paper {
+  background: repeating-linear-gradient(0deg, transparent 0 27px, #88586a3b 27px 28px),
+              repeating-linear-gradient(90deg, transparent 0 27px, #88586a3b 27px 28px);
+}
+.lens {
+  background: #f9ede4de;
+  border-color: var(--accent);
+  inset: 14% auto auto 23%;
+  box-shadow: 0 .3rem 0 #69455244;
+}
+.lens::before { border-color: #cba9bc; }
+.art-signature {
+  position: absolute;
+  inset: 22% auto auto 29%;
+  width: 35%;
+  text-align: center;
+  color: var(--accent);
+  font: italic 700 clamp(2.5rem, 7.5vw, 6rem)/1 Georgia, serif;
+  letter-spacing: -.12em;
+  transform: translateX(-.06em);
+}
+.section-intro, .byline { color: var(--muted); }
+.projects { gap: 1.3rem; }
+.card {
+  background: #fffaf5;
+  border-radius: .75rem;
+  border-top: .25rem solid #a887b1;
+}
+.card:first-child { border-top-color: var(--accent); }
+.editorial {
+  border: 0;
+  border-radius: 1rem;
+  background: #322540;
+  color: #fff8f0;
+}
+.editorial .eyebrow, .editorial p { color: #e8d4ed; }
+.editorial a { color: #ffe0cf; }
+.editorial a:focus-visible { outline-color: #ffe0cf; }
+.article-link { border-color: #8b7094; }
+.reading .byline { padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
+@media (max-width: 44rem) {
+  .hero-art { width: min(100%, 22rem); }
+  .art-signature { font-size: clamp(3rem, 14vw, 5rem); }
+}
